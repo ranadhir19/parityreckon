@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parityreckon"
+version = "1.0.0"
+description = "Exact auditor for tokenizer language premiums: fertility, premium, priced cost and lowest-premium routing per language, counted — never estimated."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "tiktoken==0.14.0",
+    "tokenizers==0.23.3",
+]
+
+[project.scripts]
+parityreckon = "parityreckon.cli:main"
+
+[tool.setuptools]
+packages = ["parityreckon"]
