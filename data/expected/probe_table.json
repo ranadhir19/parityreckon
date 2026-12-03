@@ -1,0 +1,319 @@
+{
+ "source": "parityreckon probe, PROBE_RECORD_2026-12-03.md (verdict PASS, 2026-12-03)",
+ "corpora": {
+  "flores200-devtest": {
+   "en": 1012,
+   "hi": 1012,
+   "bn": 1012
+  },
+  "app-traffic-11": {
+   "en": 11,
+   "hi": 11,
+   "bn": 11
+  }
+ },
+ "cells": {
+  "flores200-devtest": {
+   "o200k_base": {
+    "en": {
+     "tokens": 26873,
+     "words": 21901,
+     "fertility": 1.227021597187343,
+     "premium": 1.0,
+     "cost_usd": 0.0671825
+    },
+    "hi": {
+     "tokens": 42276,
+     "words": 25643,
+     "fertility": 1.648637054946769,
+     "premium": 1.5731775387935847,
+     "cost_usd": 0.10569
+    },
+    "bn": {
+     "tokens": 45592,
+     "words": 19506,
+     "fertility": 2.337332102942684,
+     "premium": 1.696572768206006,
+     "cost_usd": 0.11398
+    }
+   },
+   "cl100k_base": {
+    "en": {
+     "tokens": 27182,
+     "words": 21901,
+     "fertility": 1.2411305419843843,
+     "premium": 1.0,
+     "cost_usd": 0.81546
+    },
+    "hi": {
+     "tokens": 129348,
+     "words": 25643,
+     "fertility": 5.044183597862965,
+     "premium": 4.758590243543521,
+     "cost_usd": 3.88044
+    },
+    "bn": {
+     "tokens": 157626,
+     "words": 19506,
+     "fertility": 8.080898185173792,
+     "premium": 5.798911044073284,
+     "cost_usd": 4.72878
+    }
+   },
+   "qwen2.5": {
+    "en": {
+     "tokens": 27621,
+     "words": 21901,
+     "fertility": 1.2611752887995982,
+     "premium": 1.0,
+     "cost_usd": 0.022096800000000003
+    },
+    "hi": {
+     "tokens": 121957,
+     "words": 25643,
+     "fertility": 4.755956791327068,
+     "premium": 4.415372361608921,
+     "cost_usd": 0.0975656
+    },
+    "bn": {
+     "tokens": 138814,
+     "words": 19506,
+     "fertility": 7.116476981441608,
+     "premium": 5.025668875131241,
+     "cost_usd": 0.11105120000000002
+    }
+   },
+   "mistral-7b": {
+    "en": {
+     "tokens": 31009,
+     "words": 21901,
+     "fertility": 1.4158714213962833,
+     "premium": 1.0,
+     "cost_usd": null
+    },
+    "hi": {
+     "tokens": 137612,
+     "words": 25643,
+     "fertility": 5.366454782981711,
+     "premium": 4.437808378212777,
+     "cost_usd": null
+    },
+    "bn": {
+     "tokens": 147980,
+     "words": 19506,
+     "fertility": 7.586383676817389,
+     "premium": 4.772162920442452,
+     "cost_usd": null
+    }
+   },
+   "deepseek-v3": {
+    "en": {
+     "tokens": 27041,
+     "words": 21901,
+     "fertility": 1.234692479795443,
+     "premium": 1.0,
+     "cost_usd": 0.007301070000000001
+    },
+    "hi": {
+     "tokens": 75573,
+     "words": 25643,
+     "fertility": 2.9471200717544748,
+     "premium": 2.794756111090566,
+     "cost_usd": 0.020404710000000003
+    },
+    "bn": {
+     "tokens": 54532,
+     "words": 19506,
+     "fertility": 2.795652619706757,
+     "premium": 2.0166413963980623,
+     "cost_usd": 0.014723640000000001
+    }
+   },
+   "sarvam-1": {
+    "en": {
+     "tokens": 32434,
+     "words": 21901,
+     "fertility": 1.4809369435185609,
+     "premium": 1.0,
+     "cost_usd": null
+    },
+    "hi": {
+     "tokens": 36950,
+     "words": 25643,
+     "fertility": 1.4409390476933277,
+     "premium": 1.139236603564161,
+     "cost_usd": null
+    },
+    "bn": {
+     "tokens": 41295,
+     "words": 19506,
+     "fertility": 2.1170409104890804,
+     "premium": 1.2732009619535056,
+     "cost_usd": null
+    }
+   }
+  },
+  "app-traffic-11": {
+   "o200k_base": {
+    "en": {
+     "tokens": 174,
+     "words": 161,
+     "fertility": 1.0807453416149069,
+     "premium": 1.0,
+     "cost_usd": 0.000435
+    },
+    "hi": {
+     "tokens": 261,
+     "words": 177,
+     "fertility": 1.4745762711864407,
+     "premium": 1.5,
+     "cost_usd": 0.0006525
+    },
+    "bn": {
+     "tokens": 297,
+     "words": 139,
+     "fertility": 2.1366906474820144,
+     "premium": 1.706896551724138,
+     "cost_usd": 0.0007425
+    }
+   },
+   "cl100k_base": {
+    "en": {
+     "tokens": 175,
+     "words": 161,
+     "fertility": 1.0869565217391304,
+     "premium": 1.0,
+     "cost_usd": 0.00525
+    },
+    "hi": {
+     "tokens": 898,
+     "words": 177,
+     "fertility": 5.073446327683616,
+     "premium": 5.131428571428572,
+     "cost_usd": 0.02694
+    },
+    "bn": {
+     "tokens": 1130,
+     "words": 139,
+     "fertility": 8.129496402877697,
+     "premium": 6.457142857142857,
+     "cost_usd": 0.0339
+    }
+   },
+   "qwen2.5": {
+    "en": {
+     "tokens": 175,
+     "words": 161,
+     "fertility": 1.0869565217391304,
+     "premium": 1.0,
+     "cost_usd": 0.00014
+    },
+    "hi": {
+     "tokens": 836,
+     "words": 177,
+     "fertility": 4.72316384180791,
+     "premium": 4.777142857142858,
+     "cost_usd": 0.0006688000000000001
+    },
+    "bn": {
+     "tokens": 982,
+     "words": 139,
+     "fertility": 7.0647482014388485,
+     "premium": 5.611428571428571,
+     "cost_usd": 0.0007856
+    }
+   },
+   "mistral-7b": {
+    "en": {
+     "tokens": 193,
+     "words": 161,
+     "fertility": 1.1987577639751552,
+     "premium": 1.0,
+     "cost_usd": null
+    },
+    "hi": {
+     "tokens": 951,
+     "words": 177,
+     "fertility": 5.372881355932203,
+     "premium": 4.927461139896373,
+     "cost_usd": null
+    },
+    "bn": {
+     "tokens": 1042,
+     "words": 139,
+     "fertility": 7.496402877697841,
+     "premium": 5.398963730569948,
+     "cost_usd": null
+    }
+   },
+   "deepseek-v3": {
+    "en": {
+     "tokens": 174,
+     "words": 161,
+     "fertility": 1.0807453416149069,
+     "premium": 1.0,
+     "cost_usd": 4.698e-05
+    },
+    "hi": {
+     "tokens": 504,
+     "words": 177,
+     "fertility": 2.847457627118644,
+     "premium": 2.896551724137931,
+     "cost_usd": 0.00013608
+    },
+    "bn": {
+     "tokens": 384,
+     "words": 139,
+     "fertility": 2.762589928057554,
+     "premium": 2.206896551724138,
+     "cost_usd": 0.00010368000000000001
+    }
+   },
+   "sarvam-1": {
+    "en": {
+     "tokens": 206,
+     "words": 161,
+     "fertility": 1.279503105590062,
+     "premium": 1.0,
+     "cost_usd": null
+    },
+    "hi": {
+     "tokens": 234,
+     "words": 177,
+     "fertility": 1.3220338983050848,
+     "premium": 1.1359223300970873,
+     "cost_usd": null
+    },
+    "bn": {
+     "tokens": 245,
+     "words": 139,
+     "fertility": 1.7625899280575539,
+     "premium": 1.1893203883495145,
+     "cost_usd": null
+    }
+   }
+  }
+ },
+ "routing_recommendations": {
+  "flores200-devtest": {
+   "hi": {
+    "recommended_tokenizer": "sarvam-1",
+    "post_routing_premium": 1.139236603564161
+   },
+   "bn": {
+    "recommended_tokenizer": "sarvam-1",
+    "post_routing_premium": 1.2732009619535056
+   }
+  },
+  "app-traffic-11": {
+   "hi": {
+    "recommended_tokenizer": "sarvam-1",
+    "post_routing_premium": 1.1359223300970873
+   },
+   "bn": {
+    "recommended_tokenizer": "sarvam-1",
+    "post_routing_premium": 1.1893203883495145
+   }
+  }
+ }
+}
